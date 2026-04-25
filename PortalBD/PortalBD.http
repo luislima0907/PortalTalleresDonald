@@ -1,0 +1,6 @@
+@PortalBD_HostAddress = http://localhost:5042
+
+GET {{PortalBD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
